@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08090d">
+<meta name="description" content="سامانه تبادلات اتحادیه میمرها؛ مجموعه‌های +150V، +350V، +500 و +1K">
+<title>تبادلات اتحادیه | Memers Etehadie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090d;--panel:#10131a;--line:#29313c;--red:#f04444;--red2:#8d171d;--ice:#cbd6df;--muted:#8994a1;--gold:#d8bd79}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -18%,#32171b 0,transparent 42%),linear-gradient(180deg,#090b10,#07080b 70%);color:#f2f4f7;font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#08090de8;border-bottom:1px solid #30343c;backdrop-filter:blur(16px)}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:900;letter-spacing:.2px}.brand span{color:var(--red)}
+.nav-actions{display:flex;gap:9px;align-items:center}
+.nav-btn{border:1px solid #414751;background:#141820;padding:7px 13px;border-radius:10px;font-size:12px;color:#d9e0e8}
+.nav-btn.hot{border-color:#8c292e;color:#ff9b9b}
+.hero{min-height:590px;display:grid;place-items:center;text-align:center;position:relative;isolation:isolate;padding:55px 0 70px;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;left:50%;top:47%;border:1px solid #f0444428;border-radius:50%;transform:translate(-50%,-50%);animation:ring 5s linear infinite}
+.hero:before{width:390px;height:390px;box-shadow:0 0 0 35px #f0444408,0 0 0 80px #f0444405}
+.hero:after{width:510px;height:510px;animation-direction:reverse;animation-duration:12s}
+@keyframes ring{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.terminal{width:min(720px,100%);position:relative;border:1px solid #673238;background:linear-gradient(145deg,#151820ed,#090b10f2);border-radius:22px;padding:26px 22px 30px;box-shadow:0 25px 90px #000b,0 0 55px #d51e2a18;overflow:hidden}
+.terminal:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 3px,#ffffff08 4px);opacity:.42}
+.terminal:after{content:"";position:absolute;left:0;right:0;height:90px;top:-100px;background:linear-gradient(transparent,#f0444420,transparent);animation:scan 4s linear infinite;pointer-events:none}
+@keyframes scan{0%{top:-100px}100%{top:110%}}
+.sysline{display:flex;justify-content:space-between;gap:10px;color:#ff7777;font:700 10px/1.6 monospace;direction:ltr;letter-spacing:1.4px}
+.eye-wrap{height:190px;display:grid;place-items:center;position:relative;margin:15px auto 5px}
+.eye{width:145px;height:145px;border:2px solid #b32b34;border-radius:50%;position:relative;display:grid;place-items:center;box-shadow:0 0 22px #e3293544,inset 0 0 24px #e3293520;animation:pulse 2.2s ease-in-out infinite}
+.eye:before,.eye:after{content:"";position:absolute;border:1px solid #ff555566;border-radius:50%}
+.eye:before{inset:12px}.eye:after{inset:-12px;border-style:dashed;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{box-shadow:0 0 42px #f02b3d88,inset 0 0 32px #e3293540}}
+.lens{width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff 0 3%,#ffb2b2 5%,#ff2929 20%,#8b090f 52%,#21070a 72%);box-shadow:0 0 30px #ff2727}
+.cross{position:absolute;width:220px;height:1px;background:linear-gradient(90deg,transparent,#f04444aa,transparent)}
+.cross.v{transform:rotate(90deg)}
+.hero h1{font-size:clamp(29px,6vw,53px);line-height:1.35;margin:12px 0 4px;font-weight:900}
+.hero h1 span{color:var(--red);text-shadow:0 0 25px #f0444444}
+.hero p{color:#aeb7c2;margin:8px auto 17px;max-width:620px;font-size:14px}
+.status{display:inline-flex;align-items:center;gap:8px;border:1px solid #553037;background:#211317;border-radius:30px;padding:5px 13px;color:#ff9a9a;font:700 10px monospace;direction:ltr}
+.dot{width:7px;height:7px;border-radius:50%;background:#ff3434;box-shadow:0 0 12px #f44;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.2}}
+.cta{display:inline-block;margin-top:16px;padding:9px 19px;border-radius:10px;background:linear-gradient(120deg,#d52e39,#78151d);font-weight:800;font-size:13px;box-shadow:0 8px 25px #c21e2d30}
+.section-head{text-align:center;margin:20px auto 27px}
+.section-head small{color:#f06a70;font:700 11px monospace;letter-spacing:2px;direction:ltr;display:block}
+.section-head h2{font-size:clamp(23px,4vw,34px);margin:4px 0;font-weight:900}
+.section-head p{color:var(--muted);font-size:13px;margin:0}
+.exchange-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:70px}
+.card{position:relative;background:linear-gradient(155deg,#171b24,#0d1016);border:1px solid #303844;border-radius:19px;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s;opacity:0;transform:translateY(28px)}
+.card.show{opacity:1;transform:translateY(0)}
+.card:hover{transform:translateY(-7px);border-color:#a63c43;box-shadow:0 18px 45px #0008,0 0 25px #e52b351c}
+.card-media{position:relative;aspect-ratio:1.18/1;background:#08090d;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.12) contrast(1.08);transition:transform .7s,filter .7s}
+.card:hover .card-media img{transform:scale(1.06);filter:grayscale(0) contrast(1.12)}
+.card-media:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#090b10 0%,transparent 48%),repeating-linear-gradient(0deg,transparent 0 4px,#ffffff0a 5px);pointer-events:none}
+.media-tag{position:absolute;z-index:2;top:13px;right:13px;background:#090b10d9;border:1px solid #a83b43;color:#ff9b9f;border-radius:7px;padding:3px 9px;font:800 10px monospace;direction:ltr}
+.card-body{padding:14px}.level h3{font-size:20px}.id-value{font-size:11px}
+.level{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.level h3{font-size:22px;margin:0;font-weight:900}
+.level h3 span{color:#ff5d65}
+.level small{font:700 10px monospace;color:#ff8b8f;direction:ltr}
+.desc{color:#a5afba;font-size:12px;margin:5px 0 14px}
+.id-row{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid #2c3540;background:#0b0e13;border-radius:10px;padding:8px 10px;margin-top:8px}
+.id-label{font-size:10px;color:#8793a1;white-space:nowrap}
+.id-value{font:700 12px monospace;direction:ltr;color:#e8edf3;overflow-wrap:anywhere;text-align:left}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.link{display:block;text-align:center;border:1px solid #3b4653;background:#1a202a;border-radius:9px;padding:8px 5px;font-size:11px;font-weight:800;transition:.2s}
+.link.primary{background:linear-gradient(120deg,#b82430,#70151c);border-color:#a33139}
+.link:hover{filter:brightness(1.2);transform:translateY(-2px)}
+.scanline{height:2px;background:linear-gradient(90deg,transparent,#e23b45,transparent);opacity:.65}
+.footer-note{margin:0 auto 65px;text-align:center;color:#7f8a97;font-size:12px;border-top:1px solid #252c35;padding-top:22px}
+footer{border-top:1px solid #262c35;text-align:center;padding:22px 0 28px;color:#7d8792;font-size:11px}
+footer a{color:#e2c77e}
+.reveal{animation:reveal .9s both}
+@keyframes reveal{from{opacity:0;filter:blur(8px);transform:translateY(16px)}to{opacity:1;filter:blur(0);transform:none}}
+@media(max-width:1050px){.exchange-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:550px}}
+@media(max-width:590px){nav{height:60px}.exchange-grid{grid-template-columns:1fr;max-width:410px;margin-left:auto;margin-right:auto}.hero{min-height:520px;padding-top:35px}.terminal{padding:20px 13px}.eye-wrap{height:160px}.eye{width:125px;height:125px}.card-media{aspect-ratio:1.35/1}.sysline{font-size:8px}.nav-btn{font-size:10px;padding:6px 9px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+<noscript><style>#pixelIntro{display:none!important}body.intro-locked{overflow:auto}</style></noscript>
+</head>
+<body>
+
+<style>
+/* PIXEL DOJO INTRO — Master Panda vs. an ordinary guy (~14s) */
+body.intro-locked{overflow:hidden}
+#pixelIntro{position:fixed;inset:0;z-index:9999;overflow:hidden;background:#07050a;color:#f5f7fb;isolation:isolate;font-family:monospace}
+.px-sky{position:absolute;inset:0;background:linear-gradient(#0f0818 0 16%,#190b22 16% 30%,#2b0f2d 30% 44%,#4a1632 44% 56%,#6d1d37 56% 66%,#8f2a3a 66% 76%,#0b060b 76%)}
+.px-sun{position:absolute;left:50%;top:20%;width:min(250px,52vw);aspect-ratio:1;transform:translateX(-50%);background:linear-gradient(#ff7a5c 0 52%,transparent 52% 58%,#f2493f 58% 66%,transparent 66% 72%,#e23a46 72% 79%,transparent 79% 84%,#cf2f43 84% 90%,transparent 90% 94%,#bd2a40 94%);clip-path:polygon(30% 0,70% 0,70% 8%,86% 8%,86% 18%,100% 18%,100% 82%,86% 82%,86% 92%,70% 92%,70% 100%,30% 100%,30% 92%,14% 92%,14% 82%,0 82%,0 18%,14% 18%,14% 8%,30% 8%);opacity:.92}
+.px-bamboo i{position:absolute;bottom:23%;width:12px;background:repeating-linear-gradient(0deg,#1c3a2a 0 52px,#0c2016 52px 56px);box-shadow:inset 3px 0 0 #2d5a40}
+.px-ground{position:absolute;inset:auto 0 0;height:24%;background:repeating-linear-gradient(90deg,#2d1b27 0 70px,#241320 70px 74px);border-top:6px solid #5c3547;box-shadow:inset 0 10px 0 #3b2232}
+#pixelIntro:before{content:"";position:absolute;inset:0;z-index:7;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,transparent 45%,#000b 100%)}
+#pixelIntro:after{content:"";position:absolute;inset:0;z-index:7;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 3px,#ffffff09 4px);opacity:.55}
+.pixel-hud{position:absolute;z-index:8;top:4%;left:5%;right:5%;display:flex;justify-content:space-between;gap:10px;color:#f35a64;font:700 11px/1.5 monospace;letter-spacing:1.6px;direction:ltr;text-shadow:0 0 12px #f33}
+.pixel-hud b{font-weight:700;color:#c7d5e3}
+.pixel-caption{position:absolute;z-index:8;top:11%;left:5%;right:5%;text-align:center;font:800 clamp(13px,2.2vw,20px) monospace;letter-spacing:1.7px;color:#e5edf6;text-shadow:0 0 18px #f04444,2px 2px 0 #000;direction:ltr}
+.pixel-caption small{display:block;margin-top:8px;color:#a9b8c9;font-size:10px;letter-spacing:2px}
+.pixel-stage{position:absolute;left:50%;top:0;bottom:0;width:min(900px,100vw);transform:translateX(-50%)}
+.pixel-stage.shake{animation:pxShake .36s step-end 1}
+@keyframes pxShake{0%{transform:translate(-50%,0)}15%{transform:translate(calc(-50% + 9px),-5px)}30%{transform:translate(calc(-50% - 8px),4px)}45%{transform:translate(calc(-50% + 6px),-3px)}60%{transform:translate(calc(-50% - 4px),2px)}80%{transform:translate(calc(-50% + 2px),0)}100%{transform:translate(-50%,0)}}
+
+.actor{position:absolute;bottom:15%;--w:clamp(72px,min(22vw,17vh),124px);width:var(--w);height:calc(var(--w)*1.7);margin-left:calc(var(--w)/-2);visibility:hidden;transform-origin:50% 100%;image-rendering:pixelated}
+.actor.panda{left:38%}
+.actor.human{left:74%}
+.actor .body{position:absolute;inset:0;transform-origin:50% 92%}
+.actor svg{display:block;width:100%;height:100%;overflow:visible;shape-rendering:crispEdges}
+.panda .upper{transform-origin:50px 108px}.panda .head{transform-origin:50px 54px}
+.panda .armL{transform-origin:16.5px 60px}.panda .armR{transform-origin:83.5px 60px}
+.panda .legL{transform-origin:36.5px 108px}.panda .legR{transform-origin:63.5px 108px}
+.human .upper{transform-origin:50px 112px}.human .head{transform-origin:50px 54px}
+.human .armL{transform-origin:20.5px 60px}.human .armR{transform-origin:79.5px 60px}
+.human .legL{transform-origin:38.5px 112px}.human .legR{transform-origin:61.5px 112px}
+.human .eyeR{transform-box:fill-box;transform-origin:50% 50%}
+.eyes-x,.smirk,.human .gun{display:none}
+.panda .tail{animation:pxFlutter .5s step-end infinite}
+@keyframes pxFlutter{0%{transform:translateY(0)}50%{transform:translateY(2px)}}
+
+/* common poses */
+.actor[data-pose=idle] .upper{animation:pxBreathe 1.3s step-end infinite}
+@keyframes pxBreathe{0%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.actor[data-pose=walk] .legL,.actor[data-pose=walk] .armR{animation:pxStepA .36s step-end infinite}
+.actor[data-pose=walk] .legR,.actor[data-pose=walk] .armL{animation:pxStepB .36s step-end infinite}
+.actor[data-pose=walk] .body{animation:pxBob .36s step-end infinite}
+@keyframes pxStepA{0%{transform:rotate(22deg)}50%{transform:rotate(-22deg)}}
+@keyframes pxStepB{0%{transform:rotate(-22deg)}50%{transform:rotate(22deg)}}
+@keyframes pxBob{0%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+
+/* panda poses */
+.panda[data-pose=stance] .legL{transform:rotate(9deg)}.panda[data-pose=stance] .legR{transform:rotate(-9deg)}
+.panda[data-pose=stance] .armL{transform:rotate(-80deg)}.panda[data-pose=stance] .armR{transform:rotate(80deg)}
+.panda[data-pose=stance] .body{transform:translateY(3px)}
+.panda[data-pose=punch] .legL{transform:rotate(14deg)}.panda[data-pose=punch] .legR{transform:rotate(-14deg)}
+.panda[data-pose=punch] .upper{transform:rotate(6deg)}
+.panda[data-pose=punch] .armL{transform:rotate(-70deg) scaleY(.7)}
+.panda[data-pose=punch] .armR{animation:pxPunch .5s step-end 2 forwards}
+@keyframes pxPunch{0%{transform:rotate(-40deg) scaleY(.75)}30%{transform:rotate(-92deg) scaleY(1.28)}75%{transform:rotate(-92deg) scaleY(1.28)}100%{transform:rotate(-40deg) scaleY(.75)}}
+.panda[data-pose=kick] .legR{animation:pxKick 1s step-end forwards}
+.panda[data-pose=kick] .legL{transform:rotate(6deg)}
+.panda[data-pose=kick] .upper{transform:rotate(-14deg)}
+.panda[data-pose=kick] .armL{transform:rotate(85deg)}.panda[data-pose=kick] .armR{transform:rotate(-55deg)}
+.panda[data-pose=kick] .body{animation:pxHop 1s step-end forwards}
+@keyframes pxKick{0%{transform:rotate(-20deg)}20%{transform:rotate(-90deg)}70%{transform:rotate(-90deg)}85%{transform:rotate(-30deg)}100%{transform:rotate(0deg)}}
+@keyframes pxHop{0%{transform:translateY(0)}20%{transform:translateY(-12px)}70%{transform:translateY(-12px)}85%{transform:translateY(-4px)}100%{transform:translateY(0)}}
+.panda[data-pose=spin] .legL{transform:rotate(28deg)}.panda[data-pose=spin] .legR{transform:rotate(-28deg)}
+.panda[data-pose=spin] .armL{transform:rotate(100deg)}.panda[data-pose=spin] .armR{transform:rotate(-100deg)}
+.panda[data-pose=spin] .body{animation:pxSpin 1s step-end forwards}
+@keyframes pxSpin{0%{transform:translateY(0) scaleX(1)}10%{transform:translateY(-14px) scaleX(.55)}20%{transform:translateY(-26px) scaleX(.1)}32%{transform:translateY(-32px) scaleX(-.55)}44%{transform:translateY(-34px) scaleX(-1)}56%{transform:translateY(-32px) scaleX(-.55)}68%{transform:translateY(-26px) scaleX(.1)}80%{transform:translateY(-14px) scaleX(.55)}92%{transform:translateY(-4px) scaleX(1)}100%{transform:translateY(0) scaleX(1)}}
+.panda[data-pose=point] .legL{transform:rotate(10deg)}.panda[data-pose=point] .legR{transform:rotate(-10deg)}
+.panda[data-pose=point] .upper{transform:rotate(4deg)}
+.panda[data-pose=point] .armL{transform:rotate(28deg) scaleY(.75)}
+.panda[data-pose=point] .armR{animation:pxBeckon .5s step-end infinite}
+@keyframes pxBeckon{0%{transform:rotate(-86deg)}50%{transform:rotate(-100deg)}}
+.panda[data-pose=bow] .legL{transform:rotate(7deg)}.panda[data-pose=bow] .legR{transform:rotate(-7deg)}
+.panda[data-pose=bow] .armL{transform:rotate(-80deg)}.panda[data-pose=bow] .armR{transform:rotate(80deg)}
+.panda[data-pose=bow] .upper{animation:pxBowP .7s step-end forwards}
+@keyframes pxBowP{0%{transform:rotate(0deg)}25%{transform:rotate(14deg)}50%{transform:rotate(28deg)}75%{transform:rotate(38deg)}100%{transform:rotate(38deg)}}
+.panda[data-pose=alert] .armL{transform:rotate(40deg)}.panda[data-pose=alert] .armR{transform:rotate(-40deg)}
+.panda[data-pose=alert] .legL{transform:rotate(8deg)}.panda[data-pose=alert] .legR{transform:rotate(-8deg)}
+.panda[data-pose=alert] .head{transform:translateY(-3px)}
+.panda[data-pose=ko] .armL{transform:rotate(125deg)}.panda[data-pose=ko] .armR{transform:rotate(-130deg)}
+.panda[data-pose=ko] .legL{transform:rotate(18deg)}.panda[data-pose=ko] .legR{transform:rotate(-14deg)}
+.panda[data-pose=ko] .eyes{display:none}.panda[data-pose=ko] .eyes-x{display:inline}
+.panda[data-pose=ko] .body{animation:pxKO .9s step-end forwards}
+@keyframes pxKO{0%{transform:translate(0,0) rotate(0deg)}12%{transform:translate(-3px,-4px) rotate(-12deg)}30%{transform:translate(-6px,-26px) rotate(-40deg)}50%{transform:translate(-9px,-30px) rotate(-70deg)}70%{transform:translate(-12px,-8px) rotate(-88deg)}85%{transform:translate(-10px,-12px) rotate(-82deg)}100%{transform:translate(-12px,-6px) rotate(-90deg)}}
+.panda[data-pose=ko] svg{animation:pxHit .5s step-end forwards}
+@keyframes pxHit{0%{filter:brightness(4)}20%{filter:none}40%{filter:brightness(3)}60%{filter:none}100%{filter:none}}
+
+/* human poses */
+.human[data-pose=startle] .body{animation:pxHop2 .5s step-end forwards}
+@keyframes pxHop2{0%{transform:translateY(0)}15%{transform:translateY(-16px)}60%{transform:translateY(-16px)}80%{transform:translateY(-6px)}100%{transform:translateY(0)}}
+.human[data-pose=startle] .armL{transform:rotate(150deg)}.human[data-pose=startle] .armR{transform:rotate(-150deg)}
+.human[data-pose=bow] .upper{animation:pxBowH .6s step-end forwards}
+@keyframes pxBowH{0%{transform:rotate(0deg)}30%{transform:rotate(-16deg)}60%{transform:rotate(-30deg)}100%{transform:rotate(-40deg)}}
+.human[data-pose=rise] .upper{animation:pxRise .18s step-end forwards}
+@keyframes pxRise{0%{transform:rotate(-40deg)}50%{transform:rotate(-14deg)}100%{transform:rotate(0deg)}}
+.human[data-pose=aim] .gun,.human[data-pose=shoot] .gun,.human[data-pose=hold] .gun,.human[data-pose=look] .gun{display:inline}
+.human[data-pose=aim] .armL{animation:pxRaise .35s step-end forwards}
+@keyframes pxRaise{0%{transform:rotate(0deg)}30%{transform:rotate(40deg)}60%{transform:rotate(75deg)}100%{transform:rotate(90deg)}}
+.human[data-pose=aim] .upper,.human[data-pose=hold] .upper{transform:rotate(-3deg)}
+.human[data-pose=shoot] .armL{animation:pxRecoil .3s step-end forwards}
+@keyframes pxRecoil{0%{transform:rotate(90deg)}25%{transform:rotate(66deg)}60%{transform:rotate(82deg)}100%{transform:rotate(90deg)}}
+.human[data-pose=shoot] .upper{animation:pxKickback .3s step-end forwards}
+@keyframes pxKickback{0%{transform:rotate(0deg)}25%{transform:rotate(4deg)}100%{transform:rotate(-3deg)}}
+.human[data-pose=hold] .armL{transform:rotate(90deg)}
+.human[data-pose=look] .armL{transform:rotate(14deg)}
+.human[data-pose=look] .pupil{transform:translate(2.5px,0)}
+.human[data-pose=look] .smirk{display:inline}
+.human[data-pose=look] .eyeR{animation:pxWink .9s step-end forwards}
+@keyframes pxWink{0%{transform:scaleY(1)}50%{transform:scaleY(1)}60%{transform:scaleY(.15)}100%{transform:scaleY(.15)}}
+
+/* muzzle flash, bullet, bubbles, sfx */
+.muzzle{position:absolute;left:-43.5%;top:35.6%;width:24px;height:24px;margin:-12px 0 0 -12px;background:radial-gradient(#fff 0 22%,#ffd54a 23% 58%,#ff7a2f 59%);clip-path:polygon(50% 0,62% 32%,100% 20%,72% 50%,100% 80%,62% 68%,50% 100%,38% 68%,0 80%,28% 50%,0 20%,38% 32%);visibility:hidden;z-index:3}
+.human.fire .muzzle{visibility:visible}
+.bullet{position:absolute;left:0;top:0;width:22px;height:5px;margin:-2px 0 0 -11px;background:#ffe27a;box-shadow:-14px 0 0 #ff9f43aa,-28px 0 0 #ff9f4355;display:none;z-index:6}
+.pixel-flash{position:absolute;inset:0;z-index:9;background:#fff;opacity:0;pointer-events:none}
+.say{position:absolute;left:50%;bottom:calc(100% + 2px);transform:translateX(-50%);background:#f1f4f8;color:#141923;padding:4px 9px;border:3px solid #1b2632;box-shadow:4px 4px 0 #000a;font:900 11px/1.3 monospace;white-space:nowrap;direction:ltr;z-index:6;animation:pxSayIn .2s steps(3) both}
+.say:after{content:"";position:absolute;bottom:-9px;left:50%;width:8px;height:8px;background:#f1f4f8;border-right:3px solid #1b2632;border-bottom:3px solid #1b2632;transform:translateX(-50%) rotate(45deg)}
+@keyframes pxSayIn{from{opacity:0;transform:translateX(-50%) translateY(8px) scale(.7)}to{opacity:1;transform:translateX(-50%) scale(1)}}
+.sfx{position:absolute;z-index:8;left:50%;top:30%;font:900 clamp(34px,10vw,76px) monospace;letter-spacing:2px;color:#ffe27a;text-shadow:4px 4px 0 #b3202f,-3px -3px 0 #1a0b10,3px -3px 0 #1a0b10,-3px 3px 0 #1a0b10;direction:ltr;pointer-events:none;white-space:nowrap;animation:pxSfx .8s step-end forwards}
+.sfx.ko{color:#fff;top:36%;text-shadow:4px 4px 0 #3b6ea8,-3px -3px 0 #0b1018,3px -3px 0 #0b1018,-3px 3px 0 #0b1018}
+@keyframes pxSfx{0%{transform:translate(-50%,0) rotate(-6deg) scale(.4);opacity:1}20%{transform:translate(-50%,0) rotate(-6deg) scale(1.3)}40%{transform:translate(-50%,0) rotate(-6deg) scale(1)}85%{transform:translate(-50%,-8px) rotate(-6deg) scale(1);opacity:1}100%{transform:translate(-50%,-8px) rotate(-6deg) scale(1);opacity:0}}
+
+#pixelEnter{position:absolute;z-index:10;bottom:5%;left:50%;transform:translate(-50%,25px);opacity:0;pointer-events:none;border:2px solid #ff6870;background:linear-gradient(120deg,#d52b39,#68131c);color:white;padding:13px 25px;border-radius:3px;font:900 13px monospace;letter-spacing:1px;box-shadow:0 0 28px #ed293955,4px 4px 0 #260b10;cursor:pointer;transition:opacity .35s,transform .35s;white-space:nowrap}
+#pixelIntro.ready #pixelEnter{opacity:1;pointer-events:auto;transform:translate(-50%,0);animation:enterPulse 1.2s infinite}
+@keyframes enterPulse{50%{box-shadow:0 0 38px #f04444aa,0 0 0 5px #f044441c,4px 4px 0 #260b10}}
+#pixelEnter:focus-visible{outline:3px solid white;outline-offset:4px}
+#pixelIntro.leaving{animation:gateDrop 1.1s cubic-bezier(.7,0,.2,1) forwards;pointer-events:none}
+@keyframes gateDrop{to{transform:translateY(110%);opacity:.2}}
+@media(max-width:600px){.pixel-hud{font-size:8px;letter-spacing:.7px}.pixel-caption{top:12%;font-size:12px}#pixelEnter{bottom:6%;font-size:10px;padding:12px 14px}.say{font-size:10px;padding:3px 7px}}
+@media(max-height:650px){.pixel-caption{top:9%}#pixelEnter{bottom:3%}}
+@media(prefers-reduced-motion:reduce){#pixelIntro *{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+</style>
+
+<div id="pixelIntro" role="dialog" aria-modal="true" aria-label="ورودی پیکسلی؛ پاندای رزمی و یک آدم عادی">
+  <div class="px-sky"></div>
+  <div class="px-sun"></div>
+  <div class="px-bamboo"><i style="left:6%;height:58%"></i><i style="left:11%;height:46%"></i><i style="left:88%;height:52%"></i><i style="left:93%;height:62%"></i></div>
+  <div class="px-ground"></div>
+  <div class="pixel-hud"><span>MEMERS NETWORK // DOJO.EXE</span><b>SCENE <span id="pxScene">01/05</span></b><span>NO SKIP</span></div>
+  <div class="pixel-caption" id="pxCap"><b>A CHALLENGER APPROACHES</b><small>DOJO PROTOCOL</small></div>
+
+  <div class="pixel-stage" aria-hidden="true">
+    <!-- PANDA MASTER -->
+    <div class="actor panda" id="px-panda" data-pose="idle"><div class="body">
+      <svg viewBox="0 0 100 170">
+        <ellipse cx="50" cy="162" rx="36" ry="5" fill="#000" opacity=".45"/>
+        <g class="legs">
+          <g class="legL"><rect x="27" y="108" width="19" height="44" fill="#16181f"/><rect x="21" y="150" width="27" height="11" fill="#0a0b0f"/></g>
+          <g class="legR"><rect x="54" y="108" width="19" height="44" fill="#16181f"/><rect x="52" y="150" width="27" height="11" fill="#0a0b0f"/></g>
+        </g>
+        <g class="upper">
+          <rect x="22" y="52" width="56" height="58" fill="#f2f4f7"/>
+          <rect x="22" y="52" width="56" height="6" fill="#d5dae2"/>
+          <rect x="47" y="58" width="6" height="34" fill="#d5dae2"/>
+          <rect x="20" y="92" width="60" height="9" fill="#16181f"/>
+          <rect x="45" y="101" width="10" height="13" fill="#16181f"/>
+          <g class="armL"><rect x="10" y="58" width="13" height="40" fill="#16181f"/><rect x="9" y="96" width="15" height="12" fill="#0a0b0f"/></g>
+          <g class="armR"><rect x="77" y="58" width="13" height="40" fill="#16181f"/><rect x="76" y="96" width="15" height="12" fill="#0a0b0f"/></g>
+          <g class="head">
+            <rect x="24" y="8" width="14" height="14" fill="#16181f"/><rect x="62" y="8" width="14" height="14" fill="#16181f"/>
+            <rect x="27" y="14" width="46" height="40" fill="#f2f4f7"/>
+            <rect x="33" y="27" width="12" height="14" fill="#16181f"/><rect x="55" y="27" width="12" height="14" fill="#16181f"/>
+            <g class="eyes"><rect x="38" y="31" width="4" height="5" fill="#fff"/><rect x="59" y="31" width="4" height="5" fill="#fff"/></g>
+            <g class="eyes-x"><path d="M34.5 29.5L43.5 38.5M43.5 29.5L34.5 38.5M56.5 29.5L65.5 38.5M65.5 29.5L56.5 38.5" stroke="#fff" stroke-width="2.4" fill="none"/></g>
+            <rect x="45" y="41" width="10" height="6" fill="#16181f"/>
+            <rect x="48" y="48" width="4" height="2" fill="#16181f"/>
+            <rect x="27" y="19" width="46" height="6" fill="#e23b45"/>
+            <g class="tail"><rect x="70" y="20" width="10" height="4" fill="#e23b45"/><rect x="77" y="24" width="8" height="4" fill="#c42f3a"/></g>
+          </g>
+        </g>
+      </svg>
+    </div></div>
+
+    <!-- ORDINARY GUY -->
+    <div class="actor human" id="px-human" data-pose="idle"><div class="body">
+      <svg viewBox="0 0 100 170">
+        <ellipse cx="50" cy="162" rx="32" ry="5" fill="#000" opacity=".45"/>
+        <g class="legs">
+          <g class="legL"><rect x="30" y="112" width="17" height="40" fill="#2a3a58"/><rect x="25" y="150" width="23" height="10" fill="#e8e8ee"/></g>
+          <g class="legR"><rect x="53" y="112" width="17" height="40" fill="#2a3a58"/><rect x="52" y="150" width="23" height="10" fill="#e8e8ee"/></g>
+        </g>
+        <g class="upper">
+          <rect x="26" y="54" width="48" height="60" fill="#4f86ad"/>
+          <rect x="26" y="108" width="48" height="6" fill="#2a3a58"/>
+          <g class="armL"><rect x="14" y="58" width="12" height="14" fill="#4f86ad"/><rect x="15" y="72" width="10" height="26" fill="#d9a67e"/><rect x="15" y="96" width="11" height="10" fill="#d9a67e"/>
+            <g class="gun"><rect x="17" y="102" width="8" height="22" fill="#1b1d22"/><rect x="17" y="102" width="2" height="20" fill="#4a505c"/><rect x="22" y="104" width="7" height="12" fill="#2d3038"/></g></g>
+          <g class="armR"><rect x="74" y="58" width="12" height="14" fill="#4f86ad"/><rect x="75" y="72" width="10" height="26" fill="#d9a67e"/><rect x="74" y="96" width="11" height="10" fill="#d9a67e"/></g>
+          <g class="head">
+            <rect x="31" y="14" width="38" height="40" fill="#d9a67e"/>
+            <rect x="28" y="8" width="44" height="14" fill="#2b2020"/><rect x="28" y="14" width="5" height="14" fill="#2b2020"/><rect x="67" y="14" width="5" height="14" fill="#2b2020"/>
+            <g class="eyeL"><rect x="37" y="31" width="9" height="8" fill="#fff"/><rect class="pupil" x="37" y="33" width="4" height="5" fill="#101318"/></g>
+            <g class="eyeR"><rect x="55" y="31" width="9" height="8" fill="#fff"/><rect class="pupil" x="55" y="33" width="4" height="5" fill="#101318"/></g>
+            <rect x="44" y="46" width="12" height="3" fill="#7a4540"/>
+            <rect class="smirk" x="55" y="44" width="3" height="3" fill="#7a4540"/>
+          </g>
+        </g>
+      </svg>
+      <i class="muzzle"></i>
+    </div></div>
+  </div>
+
+  <i class="bullet"></i>
+  <div class="pixel-flash"></div>
+  <button id="pixelEnter" type="button" disabled>[ ENTER EXCHANGE DIVISION ]</button>
+</div>
+
+<script>
+(()=>{
+ const init=()=>{
+  const gate=document.getElementById('pixelIntro');
+  if(!gate)return;
+  const $=s=>gate.querySelector(s);
+  const panda=$('#px-panda'),human=$('#px-human'),stage=$('.pixel-stage');
+  const capT=$('#pxCap b'),capS=$('#pxCap small'),sceneEl=$('#pxScene');
+  const enter=$('#pixelEnter'),flash=$('.pixel-flash'),bullet=$('.bullet'),muzzle=$('.muzzle');
+  const outside=[...document.querySelectorAll('body > header, body > main, body > footer')];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.body.classList.add('intro-locked');
+  outside.forEach(el=>{el.inert=true});
+
+  const at=(ms,fn)=>setTimeout(fn,ms);
+  const pose=(el,p)=>{el.dataset.pose=p};
+  const cap=(t,s,n)=>{capT.textContent=t;capS.textContent=s||'';if(n)sceneEl.textContent=n};
+  const say=(el,txt,ms=900)=>{const d=document.createElement('div');d.className='say';d.textContent=txt;el.appendChild(d);setTimeout(()=>d.remove(),ms)};
+  const sfx=(txt,cls,ms=850)=>{const d=document.createElement('div');d.className='sfx '+(cls||'');d.textContent=txt;gate.appendChild(d);setTimeout(()=>d.remove(),ms)};
+  const flashIt=()=>flash.animate([{opacity:.9},{opacity:0}],{duration:200,easing:'steps(3,end)'});
+  const slide=(el,from,to,dur,n,sc)=>{
+    const f=`translateX(${from}px) scale(${sc?sc[0]:1})`,t=`translateX(${to}px) scale(${sc?sc[1]:1})`;
+    el.style.visibility='visible';
+    const a=el.animate([{transform:f},{transform:t}],{duration:dur,easing:`steps(${n},end)`,fill:'forwards'});
+    a.onfinish=()=>{el.style.transform=t;a.cancel()};
+  };
+  const centerDx=()=>{const s=stage.getBoundingClientRect(),h=human.getBoundingClientRect();return(s.left+s.width*.56)-(h.left+h.width/2)};
+  const ready=()=>{gate.classList.add('ready');enter.disabled=false;enter.focus({preventScroll:true})};
+
+  function fire(){
+    pose(human,'shoot');human.classList.add('fire');
+    sfx('BANG!');flashIt();
+    const mr=muzzle.getBoundingClientRect(),pr=panda.getBoundingClientRect();
+    const x0=mr.left+mr.width/2,y0=mr.top+mr.height/2,x1=pr.left+pr.width*.55,y1=pr.top+pr.height*.38;
+    const ang=Math.atan2(y1-y0,x1-x0)*180/Math.PI;
+    bullet.style.display='block';
+    const a=bullet.animate([{transform:`translate(${x0}px,${y0}px) rotate(${ang}deg)`},{transform:`translate(${x1}px,${y1}px) rotate(${ang}deg)`}],{duration:170,easing:'steps(5,end)',fill:'forwards'});
+    a.onfinish=()=>{bullet.style.display='none';a.cancel();hit()};
+    at(160,()=>{human.classList.remove('fire');pose(human,'hold')});
+  }
+  function hit(){
+    pose(panda,'ko');flashIt();
+    stage.classList.add('shake');at(400,()=>stage.classList.remove('shake'));
+    sfx('K.O.','ko',1000);
+  }
+
+  enter.addEventListener('click',()=>{
+    if(!gate.classList.contains('ready'))return;
+    gate.classList.add('leaving');
+    document.body.classList.remove('intro-locked');
+    outside.forEach(el=>{el.inert=false});
+    at(1050,()=>{gate.remove();document.getElementById('exchanges')?.scrollIntoView({behavior:'smooth',block:'start'})});
+  });
+
+  if(reduce){
+    panda.style.visibility='visible';human.style.visibility='visible';
+    pose(panda,'ko');pose(human,'look');
+    human.style.transform=`translateX(${centerDx()}px) scale(1.45)`;
+    cap('ACCESS GRANTED','EXCHANGE DIVISION','05/05');
+    at(500,ready);
+    return;
+  }
+
+  // ---- timeline (ms) ----
+  const hFrom=innerWidth-human.getBoundingClientRect().left+30;
+  const pFrom=-(panda.getBoundingClientRect().right+30);
+  at(0,()=>{pose(human,'walk');slide(human,hFrom,0,1700,17)});
+  at(1700,()=>pose(human,'idle'));
+  at(900,()=>{pose(panda,'walk');slide(panda,pFrom,0,2300,20)});
+  at(3200,()=>{pose(panda,'stance');say(panda,'HIYAH!',1000);cap('MASTER PANDA','MARTIAL ARTS SHOW','02/05')});
+  at(3700,()=>{pose(panda,'punch');say(panda,'HA!',800)});
+  at(4800,()=>{pose(panda,'kick');say(panda,'YAA!',900)});
+  at(5900,()=>{pose(panda,'spin');say(panda,'HIYAAAH!',1000)});
+  at(7000,()=>pose(panda,'stance'));
+  at(7400,()=>{
+    pose(panda,'point');say(panda,'FIGHT ME!',1500);
+    cap('CHALLENGE ISSUED','HONOR PROTOCOL','03/05');
+    pose(human,'startle');say(human,'!?',700);
+    at(550,()=>pose(human,'idle'));
+  });
+  at(9200,()=>{pose(panda,'bow');pose(human,'bow');cap('RESPECT...','THE BOW','04/05')});
+  at(10700,()=>pose(human,'rise'));
+  at(10900,()=>pose(human,'aim'));
+  at(11400,()=>{pose(panda,'alert');say(panda,'?!',600)});
+  at(11850,fire);
+  at(13000,()=>{
+    pose(human,'look');
+    slide(human,0,centerDx(),1100,9,[1,1.45]);
+    cap('...','','');
+  });
+  at(14200,()=>{say(human,'WELCOME.',1600);cap('ACCESS GRANTED','EXCHANGE DIVISION','05/05')});
+  at(15000,ready);
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+
+<header><nav class="wrap">
+<a class="brand" href="index.html">MEMERS <span>ETEHADE</span></a>
+<div class="nav-actions"><a class="nav-btn" href="index.html">← سایت اصلی</a><a class="nav-btn hot" href="#exchanges">تبادلات فعال</a></div>
+</nav></header>
+<main>
+<section class="hero wrap">
+<div class="terminal reveal">
+<div class="sysline"><span>MEMERS NETWORK // EXCHANGE DIVISION</span><span>SYS.ONLINE</span></div>
+<div class="eye-wrap" aria-hidden="true"><div class="cross"></div><div class="cross v"></div><div class="eye"><div class="lens"></div></div></div>
+<div class="status"><i class="dot"></i> SYSTEM ACTIVATED • ACCESS GRANTED</div>
+<h1>بخش <span>تبادلات</span> اتحادیه</h1>
+<p>سامانه رسمی معرفی مجموعه‌های تبادل اتحادیه میمرها؛ اطلاعات هر مجموعه را بررسی کن و مستقیم وارد کانال یا بخش تبلیغاتش شو.</p>
+<a class="cta" href="#exchanges">ورود به پایگاه تبادلات ↓</a>
+</div>
+</section>
+
+<section class="wrap" id="exchanges">
+<div class="section-head"><small>EXCHANGE DATABASE / 001—004</small><h2>پایگاه مجموعه‌های تبادل</h2><p>چهار مجموعه مستقل با شناسه تبلیغات و کانال اختصاصی خودشان</p></div>
+<div class="exchange-grid">
+<article class="card">
+<div class="card-media"><img src="assets/exchanges/150v.jpg" alt="هویت تصویری مجموعه Memers 150V"><span class="media-tag">UNIT // 150V</span></div>
+<div class="scanline"></div><div class="card-body">
+<div class="level"><h3>تبادل <span>+150V</span></h3><small>CLASS 150V</small></div>
+<p class="desc">مجموعه تبادل ۱۵۰ ویو اتحادیه میمرها</p>
+<div class="id-row"><span class="id-label">شناسه تبلیغات</span><span class="id-value">@Ad_Memers_150v</span></div>
+<div class="id-row"><span class="id-label">کانال مجموعه</span><span class="id-value">@Memers_150v</span></div>
+<div class="links"><a class="link primary" href="https://rubika.ir/Ad_Memers_150v" target="_blank" rel="noopener">ورود به تبلیغات ↗</a><a class="link" href="https://rubika.ir/Memers_150v" target="_blank" rel="noopener">مشاهده کانال ↗</a></div>
+</div></article>
+<article class="card">
+<div class="card-media"><img src="assets/exchanges/350v.png" alt="هویت تصویری مجموعه Memers 350V"><span class="media-tag">UNIT // 350V</span></div>
+<div class="scanline"></div><div class="card-body">
+<div class="level"><h3>تبادل <span>+350</span></h3><small>CLASS 350</small></div>
+<p class="desc">مجموعه تبادل ۳۵۰ ویو اتحادیه میمرها</p>
+<div class="id-row"><span class="id-label">شناسه تبلیغات</span><span class="id-value">@Ad_Memers_350v</span></div>
+<div class="id-row"><span class="id-label">کانال مجموعه</span><span class="id-value">@Memers_350v</span></div>
+<div class="links"><a class="link primary" href="https://rubika.ir/Ad_Memers_350v" target="_blank" rel="noopener">ورود به تبلیغات ↗</a><a class="link" href="https://rubika.ir/Memers_350v" target="_blank" rel="noopener">مشاهده کانال ↗</a></div>
+</div></article>
+
+<article class="card">
+<div class="card-media"><img src="assets/exchanges/500.png" alt="هویت تصویری مجموعه Memers 500"><span class="media-tag">UNIT // 500</span></div>
+<div class="scanline"></div><div class="card-body">
+<div class="level"><h3>تبادل <span>+500</span></h3><small>CLASS 500</small></div>
+<p class="desc">مجموعه تبادل ۵۰۰ اتحادیه میمرها</p>
+<div class="id-row"><span class="id-label">شناسه تبلیغات</span><span class="id-value">@Ad_Memers_500</span></div>
+<div class="id-row"><span class="id-label">کانال مجموعه</span><span class="id-value">@Memers_500</span></div>
+<div class="links"><a class="link primary" href="https://rubika.ir/Ad_Memers_500" target="_blank" rel="noopener">ورود به تبلیغات ↗</a><a class="link" href="https://rubika.ir/Memers_500" target="_blank" rel="noopener">مشاهده کانال ↗</a></div>
+</div></article>
+
+<article class="card">
+<div class="card-media"><img src="assets/exchanges/1k.png" alt="هویت تصویری مجموعه Memers 1K"><span class="media-tag">UNIT // 1K</span></div>
+<div class="scanline"></div><div class="card-body">
+<div class="level"><h3>تبادل <span>+1K</span></h3><small>CLASS 1K</small></div>
+<p class="desc">مجموعه تبادل هزار اتحادیه میمرها</p>
+<div class="id-row"><span class="id-label">شناسه تبلیغات</span><span class="id-value">@Ad_Etehadie</span></div>
+<div class="id-row"><span class="id-label">کانال مجموعه</span><span class="id-value">@Memers_1K</span></div>
+<div class="links"><a class="link primary" href="https://rubika.ir/Ad_Etehadie" target="_blank" rel="noopener">ورود به تبلیغات ↗</a><a class="link" href="https://rubika.ir/Memers_1K" target="_blank" rel="noopener">مشاهده کانال ↗</a></div>
+</div></article>
+</div>
+<p class="footer-note">این بخش زیرمجموعه اتحادیه میمرهاست. برای اصلاح شناسه‌ها یا افزودن مجموعه جدید، اطلاعات به‌روز را در نسخه سایت ثبت کنید.</p>
+</section>
+</main>
+<footer><div>🆔 <a href="https://rubika.ir/Memers_Etehadie" target="_blank" rel="noopener">@Memers_Etehadie</a></div><div>© Memers Etehadie — Exchange Division</div></footer>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}
+ }),{threshold:.12});
+ cards.forEach(card=>observer.observe(card));
+}else{cards.forEach(card=>card.classList.add('show'))}
+</script>
+</body>
+</html>

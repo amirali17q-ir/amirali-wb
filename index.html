@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="اتحادیه میمرها؛ پایگاه معرفی کانال‌های عضو، اساسنامه و جامعه کانال‌داران روبیکا">
+<title>اتحادیه میمرها | Memers Etehadie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090909;--panel:#111;--panel2:#171717;--line:#292929;--text:#f5f5f5;--muted:#aaa;--gold:#e7c46a;--gold2:#a98736;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#282018 0,transparent 45%),var(--bg);color:var(--text);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.9}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+.topbar{position:sticky;top:0;z-index:20;background:#090909eF;border-bottom:1px solid #292929;backdrop-filter:blur(16px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;font-weight:900}.brand img{width:43px;height:43px;object-fit:cover;border-radius:50%;border:1px solid var(--gold)}
+.navlinks{display:flex;gap:22px;align-items:center;color:#ccc;font-size:14px}.navlinks a:hover{color:var(--gold)}.navtools{display:flex;gap:9px;align-items:center}
+.btn{border:1px solid #454545;background:#171717;color:white;border-radius:12px;padding:8px 14px;cursor:pointer;transition:.2s}.btn:hover{border-color:var(--gold);transform:translateY(-2px)}.btn.gold{background:linear-gradient(135deg,#f0d88d,#b18a36);color:#17120a;border:0;font-weight:900}
+.menu-btn{display:none}
+.hero{padding:62px 0 48px;text-align:center;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:430px;height:430px;border:1px solid #c7a65320;border-radius:50%;left:50%;top:-180px;transform:translateX(-50%);box-shadow:0 0 0 35px #c7a65308,0 0 0 75px #c7a65305;pointer-events:none}
+.hero-logo{width:164px;height:164px;object-fit:cover;border-radius:50%;border:4px solid #e6c66e;box-shadow:0 0 45px #c7a65335;position:relative}.eyebrow{color:var(--gold);font-size:13px;letter-spacing:2px;margin:15px 0 0;font-weight:800}.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.35;margin:5px 0 8px;font-weight:900}.hero h1 span{color:var(--gold)}.hero p{color:#bbb;max-width:680px;margin:0 auto 22px}.hero-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px auto 0;max-width:660px}.stat{background:#ffffff08;border:1px solid #ffffff13;border-radius:15px;padding:10px}.stat b{display:block;color:var(--gold);font-size:22px}.stat small{color:#aaa}
+section{padding:38px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:20px}.section-head h2{font-size:26px;margin:0;font-weight:900}.section-head p{color:var(--muted);margin:3px 0 0;font-size:13px}.section-head h2:before{content:"";display:inline-block;width:5px;height:24px;background:var(--gold);border-radius:8px;margin-left:10px;vertical-align:-4px}
+.panel{background:linear-gradient(145deg,#151515,#0e0e0e);border:1px solid var(--line);border-radius:22px;padding:22px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.search{flex:1;min-width:190px;background:#0b0b0b;border:1px solid #333;border-radius:12px;color:white;padding:10px 14px;outline:none}.search:focus{border-color:var(--gold)}.filter{background:#151515;border:1px solid #333;color:#ddd;border-radius:12px;padding:9px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.channel{background:#151515;border:1px solid #292929;border-radius:17px;padding:14px;display:flex;gap:12px;align-items:center;min-width:0;transition:.2s}.channel:hover{border-color:#947a40;transform:translateY(-3px);background:#1a1916}.avatar{width:62px;height:62px;flex:0 0 62px;border-radius:15px;background:linear-gradient(135deg,#28231a,#111);border:1px dashed #76613a;display:grid;place-items:center;overflow:hidden;position:relative;color:var(--gold);font-size:23px;font-weight:900}.avatar img{width:100%;height:100%;object-fit:cover}.channel-info{min-width:0;flex:1}.channel-info strong{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.channel-info small{display:block;color:#999;direction:ltr;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px}.channel-actions{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.mini{font-size:11px;padding:4px 8px;border-radius:8px;background:#24211a;border:1px solid #514329;color:#e8cf8c;cursor:pointer}.mini.link{background:#222;border-color:#393939;color:#ddd}.rank{color:var(--gold);font-weight:900;font-size:12px;align-self:flex-start}
+.sponsor{position:fixed;z-index:30;left:16px;bottom:16px;background:#171717;border:1px solid #b99448;border-radius:15px;padding:8px 12px;display:flex;align-items:center;gap:9px;box-shadow:0 8px 30px #0009}.sponsor img{width:37px;height:37px;border-radius:11px;object-fit:cover}.sponsor b{display:block;font-size:12px}.sponsor small{display:block;color:#bbb;font-size:10px}
+.memes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.meme-card{overflow:hidden;background:#151515;border:1px solid #303030;border-radius:17px;transition:.2s}
+.meme-card:hover{transform:translateY(-3px);border-color:#947a40}
+.meme-image{width:100%;aspect-ratio:4/3;display:block;object-fit:contain;background:#0b0b0b}
+.meme-caption{padding:12px 14px}
+.meme-caption strong{display:block;font-size:14px;margin-bottom:5px}
+.meme-provider{display:inline-flex;align-items:center;gap:6px;color:#e8cf8c;font-size:12px;border:1px solid #514329;background:#24211a;border-radius:9px;padding:5px 9px}
+.meme-provider:hover{background:#332b1b;border-color:var(--gold)}
+.memes-empty{grid-column:1/-1;text-align:center;color:#aaa;padding:26px 12px}
+@media(max-width:850px){.memes-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.memes-grid{grid-template-columns:1fr}}
+.law-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.law{background:#141414;border:1px solid #292929;border-radius:16px;padding:17px}.law h3{margin:0 0 7px;color:var(--gold);font-size:16px}.law p{margin:0;color:#c7c7c7;font-size:14px}.law ul{margin:5px 0 0;padding-right:20px;color:#c7c7c7;font-size:14px}
+.join-box{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(110deg,#201b10,#111);border:1px solid #67532b;border-radius:22px;padding:24px}.join-box h3{margin:0;font-size:21px}.join-box p{color:#bbb;margin:4px 0 0;font-size:13px}
+footer{border-top:1px solid #292929;padding:25px 0 90px;text-align:center;color:#888;font-size:12px}.footer-name{color:var(--gold);font-weight:900}
+.music-control{position:fixed;right:16px;bottom:16px;z-index:31;display:flex;align-items:center;gap:10px;background:#151515;border:1px solid #6d592f;border-radius:16px;padding:8px 10px;box-shadow:0 8px 30px #000b}.music-control .btn{box-shadow:0 6px 25px #0009}.music-cover{width:46px;height:46px;border-radius:11px;object-fit:cover;border:1px solid #8e7138}.music-meta{min-width:115px}.music-meta b{display:block;font-size:12px;color:#f0d58c}.music-meta small{display:block;font-size:10px;color:#aaa}.music-control .btn{white-space:nowrap}
+.empty{grid-column:1/-1;text-align:center;color:#999;padding:30px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px;font-size:12px}}
+@media(max-width:620px){.nav{height:auto;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:7px;gap:4px}.brand{font-size:13px}.brand img{width:37px;height:37px}.menu-btn{display:none}.navlinks{display:flex;position:static;order:3;width:100%;padding:5px 0 7px;margin:0;background:transparent;border:0;border-radius:0;flex-direction:row;align-items:center;gap:8px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}.navlinks a{flex:0 0 auto;padding:6px 10px;border:1px solid #303030;border-radius:9px;background:#141414;font-size:11px}.navtools .desktop{display:none}.hero{padding:38px 0 25px}.hero-logo{width:130px;height:130px}.stats{gap:7px}.stat{padding:8px 4px}.stat b{font-size:18px}.stat small{font-size:10px}.grid{grid-template-columns:1fr}.law-grid{grid-template-columns:1fr}.panel{padding:13px}.section-head h2{font-size:22px}.join-box{display:block;text-align:center}.join-box .btn{margin-top:12px}.sponsor{left:10px;bottom:10px;padding:6px 9px}.sponsor img{width:32px;height:32px}.music-control{right:10px;bottom:10px;gap:7px;padding:6px 8px}.music-cover{width:37px;height:37px}.music-meta{min-width:88px}.music-meta b{font-size:10px}.music-meta small{font-size:9px}.music-control .btn{font-size:10px;padding:6px 8px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="#home"><img src="assets/logo.png" alt="نشان اتحادیه"><span>اتحادیه میمرها</span></a>
+<nav class="navlinks" id="navlinks"><a href="#home">خانه</a><a href="#channels">کانال‌های عضو</a><a href="memes.html">میم منتخب اتحادیه</a><a href="allies.html">متحدان ما 🤝</a><a href="exchanges.html">تبادلات اتحادیه ⚙️</a><a href="#law">اساسنامه</a><a href="#community">جامعه کانال‌داران</a></nav>
+<div class="navtools"><button class="btn desktop" id="musicTop">♫ موسیقی: خاموش</button><button class="btn menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button></div>
+</div></header>
+<main>
+<section class="hero wrap" id="home">
+<img class="hero-logo" src="assets/logo.png" alt="لوگوی اتحادیه میمرها">
+<div class="eyebrow">MEMERS COMMUNITY • RUBIKA</div>
+<h1>اتحادیه <span>میمرها</span></h1>
+<p>خانه‌ای برای کانال‌های میم و طنز روبیکا؛ با هدف اتحاد، همکاری، رقابت سالم و حمایت از اعضای فعال.</p>
+<div class="hero-actions"><a class="btn gold" href="#channels">مشاهده کانال‌های عضو</a><a class="btn" href="#law">مطالعه اساسنامه</a></div>
+<div class="stats"><div class="stat"><b id="count">۵۱</b><small>کانال ثبت‌شده</small></div><div class="stat"><b>۱</b><small>جامعه مشترک</small></div><div class="stat"><b>۱۴۰۵</b><small>سال فعالیت</small></div></div>
+</section>
+<section class="wrap" id="channels"><div class="section-head"><div><h2>کانال‌های ثبت‌شده اتحادیه</h2><p>فهرست کانال‌های معرفی‌شده و مورد تأیید اتحادیه</p></div></div>
+<div class="panel"><div class="toolbar"><input class="search" id="search" placeholder="جست‌وجوی نام کانال یا آیدی..."><select class="filter" id="sort"><option value="default">ترتیب اصلی</option><option value="name">مرتب‌سازی الفبایی</option></select></div><div class="grid" id="channelGrid"></div></div>
+</section>
+<section class="wrap" id="law"><div class="section-head"><div><h2>اساسنامه اتحادیه</h2><p>چارچوب همکاری و فعالیت اعضای اتحادیه میمرهای روبیکا</p></div></div>
+<div class="law-grid">
+<article class="law"><h3>ماده ۱ ـ نام و هدف</h3><p>این مجموعه با نام اتحادیه میمرهای روبیکا فعالیت می‌کند. اتحادیه از کانال‌های میم و طنز تشکیل شده است. هدف اتحادیه، همکاری و رقابت سالم میان اعضاست.</p></article>
+<article class="law"><h3>ماده ۲ ـ اهداف اتحادیه</h3><ul><li>ایجاد اتحاد میان کانال‌های عضو.</li><li>حمایت از اعضای فعال.</li><li>برگزاری مسابقات و رویدادهای میمی.</li><li>ایجاد رقابت سالم.</li><li>افزایش همکاری میان کانال‌ها.</li><li>رسیدگی به اختلافات میان اعضا.</li></ul></article>
+<article class="law"><h3>ماده ۳ ـ عضویت</h3><p>کانال‌های فعال در زمینه میم و طنز می‌توانند عضو شوند. عضویت با تأیید مدیریت اتحادیه انجام می‌شود. هر عضو موظف به رعایت قوانین اتحادیه است.</p></article>
+<article class="law"><h3>ماده ۴ ـ حقوق اعضا</h3><p>هر عضو حق دارد:</p><ul><li>در مسابقات اتحادیه شرکت کند.</li><li>پیشنهادهای خود را ارائه دهد.</li><li>در تصمیمات مهم مشارکت کند.</li><li>از همکاری سایر اعضا استفاده کند.</li><li>نسبت به تصمیمات اعتراض کند.</li></ul></article>
+<article class="law"><h3>ماده ۵ ـ مسابقات</h3><p>اتحادیه می‌تواند مسابقات میم برگزار کند. معیارهای مسابقات می‌تواند شامل خلاقیت، کیفیت، میزان طنز، اصالت محتوا و رأی مخاطبان باشد.</p></article>
+<article class="law"><h3>ماده ۶ ـ تصمیم‌گیری</h3><p>تصمیمات مهم توسط ریاست و شورای اتحادیه بررسی می‌شوند. در مسائل مهم، می‌توان از اعضا رأی‌گیری کرد. نتیجه رأی‌گیری پس از اعلام رسمی اجرا می‌شود.</p></article>
+<article class="law"><h3>ماده ۷ ـ استقلال اعضا</h3><p>هر کانال عضو، مدیریت مستقل خود را دارد. عضویت در اتحادیه مالکیت کانال را تغییر نمی‌دهد. اتحادیه فقط امور مشترک اعضا را مدیریت می‌کند.</p></article>
+</div></section>
+<section class="wrap" id="community"><div class="join-box"><div><h3>به جامعه کانال‌داران روبیکا بپیوندید</h3><p>برای ارتباط و تعامل با دیگر مدیران کانال‌های عضو اتحادیه</p></div><a class="btn gold" target="_blank" rel="noopener" href="https://rubika.ir/joing/+BBHFJDFFG0YGFZKGYOPWYZRLHKJECFZU">ورود به گپ اتحادیه ↗</a></div></section>
+</main>
+<footer><div class="wrap"><div class="footer-name">اتحادیه میمرها | Memers Etehadie</div><div>© تمامی حقوق محتوای این صفحه متعلق به اتحادیه میمرهاست.</div><div dir="ltr">@MEMERS_ETEHADIE</div></div></footer>
+<a class="sponsor" href="https://rubika.ir/joinc/+DJFCIIGE0JGNXEHYICYNIGLMNZSUIXVY" target="_blank" rel="noopener"><img src="assets/channels/1.jpg" alt="لوگوی طنزسیتی"><span><b>طنزسیتی</b><small>اسپانسر اتحادیه</small></span></a>
+<div class="music-control"><img class="music-cover" src="assets/music/cover.svg" alt="کاور موسیقی اتحادیه"><div class="music-meta"><b>موسیقی پس‌زمینه</b><small id="musicStatus">آماده پخش</small></div><button class="btn" id="musicBtn">♫ پخش</button></div>
+<audio id="audio" src="assets/music/background.mp3" loop preload="none"></audio>
+<script>
+const channels = [
+  ["طنزسیتی / Humor City", "@humor_city001", "🏆"],
+  ["پرشین میم", "@PERSIAN_MIMES", "🥈"],
+  ["توییتر نــوآ", "@TwiTTeR_NoVa", "🥉"],
+  ["سیگما فانک", "@SIGMA_BOYSZ", ""],
+  ["مستر میم", "@MR_MIME", ""],
+  ["بِست فانک", "@BEST_FUNK_MUSIC", ""],
+  ["کوروش میم", "@Kourosh_Memez", ""],
+  ["میم مدیا", "@Memes_Media", ""],
+  ["مدرسه میم", "@schoolmeme", ""],
+  ["پادشاه میم", "@Mame_King2", ""],
+  ["دکتر کوسه", "@DrShark", ""],
+  ["پاستیل میم", "@Pastille_Meme", ""],
+  ["سیگما میم", "@s3igma_meme", ""],
+  ["بی بی سی میم", "@BBC_MEME1", ""],
+  ["ایران میم", "@IRANMIMIR", ""],
+  ["اکسپلور میم", "@exspelor_memeORG", ""],
+  ["خوانده میم", "@khandeh_Memes", ""],
+  ["شٰدو میم", "@ShaDoW_MeMeZ", ""],
+  ["پیکان میم", "@Peykan_MeMe", ""],
+  ["بلو میم", "@Blue_Mime", ""],
+  ["سیگما انگیزه", "@mim_angizeshi_77", ""],
+  ["کهکشان میم", "@kahkeshan_memes", ""],
+  ["میم خام", "@MeMeKham1", ""],
+  ["سرهنگ میم", "@sarhangmemes", ""],
+  ["کاپیتان میم", "@mrcaptain_meme", ""],
+  ["بکرومز میم", "@bakaroms_Meme", ""],
+  ["فوتبال میم", "@Footbal_Memez", ""],
+  ["پرمیوم میم", "@Meme_Premium", ""],
+  ["اهنگ فانک", "@fankip1212", ""],
+  ["دوغ میم", "@Doogh__Meme", ""],
+  ["هیرو میم", "@HeroMeme", ""],
+  ["دونات میم", "@Donut_Meme", ""],
+  ["تایتان میم", "@titanmeme", ""],
+  ["میم کریم", "@MemeKarimChannel", ""],
+  ["ارشاگون میم", "@arshagon", ""],
+  ["گاردین میم", "@Guardian_meme", ""],
+  ["دکستر سیگما", "@Dexter_Morganz", ""],
+  ["تام فان", "@TOM_FUN", ""],
+  ["کاوو میم", "@Kavo_Meme", ""],
+  ["ساندویچ میم", "@SANDWICH_MEEME", ""],
+  ["هازارد میم", "@Hazard_meme", ""],
+  ["هیرو فانک", "@Hero_FUNK", ""],
+  ["تورک میم", "@GIF_MEME_MM", ""],
+  ["وکس میم", "@VEX_MEME", ""],
+  ["ترافیک میم", "@traffik_meme", ""],
+  ["کوکا میم", "@coca_meme7", ""],
+  ["میم ورس", "@MemeVerseIR", ""],
+  ["فسیل میم", "@MEME_Foseal12", ""],
+  ["نپتون میم", "@NeptuneMeMe", ""],
+  ["جان میم", "@janmeme", ""]
+];
+
+
+const CUSTOM = {
+  "humor_city001": { link: "https://rubika.ir/joinc/+DJFCIIGE0JGNXEHYICYNIGLMNZSUIXVY" },
+  "Kourosh_Memez": { link: "https://rubika.ir/joinc/+FHEGBJJJ0KBPYCWCOZVIJHIBWBJHFFFS" }
+};
+
+
+const cleanId = s => String(s).replace(/[@\u200c\u200d\u200e\u200f\s]/g,'');
+
+
+const PROFILE_IMAGES = {
+  "humor_city001": "assets/channels/1.jpg",
+  "Kourosh_Memez": "assets/channels/7.jpg",
+  "PERSIAN_MIMES": "assets/channels/3.jpg",
+  "TwiTTeR_NoVa": "assets/channels/2.jpg",
+  "SIGMA_BOYSZ": "assets/channels/4.jpg",
+  "MR_MIME": "assets/channels/5.jpg",
+  "BEST_FUNK_MUSIC": "assets/channels/6.jpg",
+  "schoolmeme": "assets/channels/9.jpg",
+  "Mame_King2": "assets/channels/11.jpg",
+  "DrShark": "assets/channels/19.jpg",
+  "Memes_Media": "assets/channels/12.jpg",
+  "Pastille_Meme": "assets/channels/14.jpg",
+  "BBC_MEME1": "assets/channels/17.jpg",
+  "IRANMIMIR": "assets/channels/16.jpg",
+  "exspelor_memeORG": "assets/channels/22.jpg",
+  "khandeh_Memes": "assets/channels/23.jpg",
+  "ShaDoW_MeMeZ": "assets/channels/27.jpg",
+  "Peykan_MeMe": "assets/channels/20.jpg",
+  "Blue_Mime": "assets/channels/21.jpg",
+  "mim_angizeshi_77": "assets/channels/24.jpg",
+  "kahkeshan_memes": "assets/channels/25.jpg",
+  "MeMeKham1": "assets/channels/28.jpg",
+  "sarhangmemes": "assets/channels/57.jpg",
+  "mrcaptain_meme": "assets/channels/30.jpg",
+  "bakaroms_Meme": "assets/channels/31.jpg",
+  "Doogh__Meme": "assets/channels/32.jpg",
+  "HeroMeme": "assets/channels/38.jpg",
+  "Donut_Meme": "assets/channels/33.jpg",
+  "titanmeme": "assets/channels/41.jpg",
+  "MemeKarimChannel": "assets/channels/37.jpg",
+  "arshagon": "assets/channels/35.jpg",
+  "Guardian_meme": "assets/channels/40.jpg",
+  "Dexter_Morganz": "assets/channels/53.jpg",
+  "TOM_FUN": "assets/channels/42.jpg",
+  "SANDWICH_MEEME": "assets/channels/44.jpg",
+  "Hazard_meme": "assets/channels/45.jpg",
+  "GIF_MEME_MM": "assets/channels/46.jpg",
+  "VEX_MEME": "assets/channels/47.jpg",
+  "traffik_meme": "assets/channels/48.jpg",
+  "coca_meme7": "assets/channels/49.jpg",
+  "MemeVerseIR": "assets/channels/50.jpg",
+  "MEME_Foseal12": "assets/channels/52.jpg",
+  "NeptuneMeMe": "assets/channels/39.jpg",
+  "janmeme": "assets/channels/54.jpg",
+  "s3igma_meme": "assets/channels/60.jpg",
+  "Footbal_Memez": "assets/channels/59.jpg",
+  "Meme_Premium": "assets/channels/56.jpg",
+  "fankip1212": "assets/channels/58.jpg",
+  "Kavo_Meme": "assets/channels/61.jpg",
+};
+
+const profileImages = Object.fromEntries(
+  Object.entries(PROFILE_IMAGES).map(([id, path]) => [cleanId(id).toLowerCase(), path])
+);
+
+const safeUrl = u => (typeof u==='string' && /^https?:\/\//i.test(u.trim())) ? u.trim() : '';
+const custom = Object.fromEntries(Object.entries(CUSTOM).map(([k,v])=>[cleanId(k).toLowerCase(),v]));
+{const sp=document.querySelector('.sponsor'),t=custom['humor_city001'];if(sp&&t&&safeUrl(t.link))sp.href=safeUrl(t.link);}
+
+const grid=document.getElementById('channelGrid'), search=document.getElementById('search'), sort=document.getElementById('sort');
+function render(){
+ let list=channels.map((c,i)=>{const cid=cleanId(c[1]),x=custom[cid.toLowerCase()]||{};return {name:c[0],id:c[1],cid,medal:c[2]||'',i,image:profileImages[cid.toLowerCase()]||'',link:safeUrl(x.link),text:x.text,button:x.button}});
+ const q=search.value.trim().toLocaleLowerCase('fa'); if(q) list=list.filter(c=>(c.name+' '+c.id+' '+(c.text||'')).toLocaleLowerCase('fa').includes(q));
+ if(sort.value==='name') list.sort((a,b)=>a.name.localeCompare(b.name,'fa'));
+ grid.innerHTML='';
+ if(!list.length){grid.innerHTML='<div class="empty">موردی با این مشخصات پیدا نشد.</div>';return}
+ list.forEach(c=>{
+  const el=document.createElement('article');el.className='channel';
+  const avatar=document.createElement('div');avatar.className='avatar';
+  const fallback=document.createElement('span');fallback.textContent=c.name.trim().slice(0,1);avatar.append(fallback);
+  const im=document.createElement('img');im.alt='تصویر '+c.name;im.style.display='none';
+  if(c.image){
+   im.onload=()=>{im.style.display='block';fallback.style.display='none'};
+   im.onerror=()=>{im.style.display='none';fallback.style.display='grid'};
+   im.src=c.image;
+  } else { fallback.style.display='grid'; }
+  avatar.append(im);
+  const info=document.createElement('div');info.className='channel-info';
+  const strong=document.createElement('strong');strong.textContent=c.name;
+  const small=document.createElement('small');small.textContent=c.text||c.id;
+  const actions=document.createElement('div');actions.className='channel-actions';
+  const link=document.createElement('a');link.className='mini link';link.textContent=c.button||'مشاهده کانال ↗';
+  link.href=c.link||('https://rubika.ir/'+c.cid);
+  link.target='_blank';link.rel='noopener';
+  actions.append(link);info.append(strong,small,actions);
+  const rank=document.createElement('span');rank.className='rank';rank.textContent=c.medal||String(c.i+1).padStart(2,'0');
+  el.append(avatar,info,rank);grid.append(el);
+ });
+}
+search.addEventListener('input',render);sort.addEventListener('change',render);render();
+const audio=document.getElementById('audio'), musicBtn=document.getElementById('musicBtn'), musicTop=document.getElementById('musicTop'), musicStatus=document.getElementById('musicStatus');let playing=false;
+function updateMusic(){musicBtn.textContent=playing?'Ⅱ توقف':'♫ پخش';musicStatus.textContent=playing?'در حال پخش':'موسیقی پس‌زمینه';musicTop.textContent=playing?'♫ موسیقی: روشن':'♫ موسیقی: خاموش'}
+async function toggleMusic(){if(playing){audio.pause();playing=false;updateMusic();return}try{await audio.play();playing=true;updateMusic()}catch(e){musicStatus.textContent='فایل background.mp3 را در پوشه music بگذارید';alert('فایل موسیقی پیدا نشد یا قابل پخش نیست. فایل آهنگ را با نام background.mp3 داخل پوشه assets/music قرار بده و صفحه را تازه‌سازی کن.')}}
+musicBtn.addEventListener('click',toggleMusic);musicTop.addEventListener('click',toggleMusic);
+audio.addEventListener('pause',()=>{playing=false;updateMusic()});audio.addEventListener('play',()=>{playing=true;updateMusic()});
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+</script>
+</body></html>
